@@ -53,7 +53,7 @@ that shell-3 input.
 - [Ratio notebooks](notebooks/ratio1.ipynb) / [Person2](notebooks/ratio2.ipynb)
 - [Person1 ratios](results/ratios_person1.csv) / [Person2 ratios](results/ratios_person2.csv)
 - [Example FDI 11 profiles](results/profiles/person1_fdi11_shell3.csv) / [Person2](results/profiles/person2_fdi11_shell3.csv)
-- [Figure script](scripts/render_figures.py)
+- [Figure script](scripts/render_figures.py) — regenerates the overview SVG from the saved CSVs (standard library only); no notebook is rerun.
 
 ## Scope and limitations
 

@@ -4,6 +4,7 @@
 !/README.md
 !/LICENSE
 !/requirements.txt
+!/CITATION.cff
 
 # Documentation and governance remain local.
 
@@ -16,23 +17,18 @@
 !/notebooks/ratio2.ipynb
 !/notebooks/Pulp.ipynb
 
-# Publish only the selected tables and the overview figure.
+# Publish only the saved ratio tables, the two example profiles and the overview figure.
 !/results/
 /results/*
-!/results/crown_root_ratio_dynamic_10_90.csv
-!/results/ratio_summary.csv
+!/results/ratios_person1.csv
+!/results/ratios_person2.csv
+!/results/profiles/
+/results/profiles/*
+!/results/profiles/person1_fdi11_shell3.csv
+!/results/profiles/person2_fdi11_shell3.csv
 !/results/figures/
 /results/figures/*
 !/results/figures/prototype-overview.svg
-!/results/3/
-/results/3/*
-!/results/3/upper_right_central_incisor_fdi11.csv
-!/results/P2/
-/results/P2/*
-!/results/P2/crown_root_ratio_dynamic_10_90.csv
-!/results/P2/3/
-/results/P2/3/*
-!/results/P2/3/upper_right_central_incisor_fdi11.csv
 
 # Keep only the small figure renderer from the scripts directory.
 !/scripts/

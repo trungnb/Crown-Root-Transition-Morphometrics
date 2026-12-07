@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it using these metadata."
+type: software
+title: "Crown-Root Transition Morphometrics: an exploratory two-case CT prototype"
+abstract: "Two-case CT prototype using outer-shell tooth intensity profiles to derive an intensity-based crown-root transition proxy. It does not establish anatomical CEJ localisation."
+authors:
+  - family-names: Nguyen
+    given-names: Bao Trung
+    orcid: "https://orcid.org/0009-0007-7341-8925"
+repository-code: "https://github.com/trungnb/Crown-Root-Transition-Morphometrics"
+url: "https://trungnb.github.io/"
+keywords: [CT, dental morphometrics, crown-root ratio, intensity profile, prototype]
